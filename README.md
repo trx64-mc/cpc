@@ -4,7 +4,7 @@ The Amstrad CPC 464, 664 and 6128 for TRX64U MultiCore on the C64 Ultimate and t
 
 | Core | Folder | Version |
 |---|---|---|
-| Amstrad CPC 464 / 664 / 6128 | `cores/cpc/` | 0.3.0 |
+| Amstrad CPC 464 / 664 / 6128 | `cores/cpc/` | 0.4.0 |
 
 Each core is a large core: its own bitstream, its own `.cor`, its own app. State in the registry: experimental.
 
