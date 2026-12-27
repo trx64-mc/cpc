@@ -1,14 +1,20 @@
 # Amstrad CPC
 
-The Amstrad CPC 464, 664 and 6128 for TRX64U MultiCore on the C64 Ultimate and the Ultimate 64 Elite II (XC7A50T).
+The Amstrad CPC 464, 664 and 6128 for TRX64U MultiCore on the C64 Ultimate and the Ultimate 64 Elite II (XC7A50T or XC7A100T).
 
 | Core | Folder | Version |
 |---|---|---|
-| Amstrad CPC 464 / 664 / 6128 | `cores/cpc/` | 0.4.0 |
+| Amstrad CPC 464 / 664 / 6128 | `cores/cpc/` | 0.5.0 |
 
 Each core is a large core: its own bitstream, its own `.cor`, its own app. State in the registry: experimental.
 
 The three CPC models with floppy images (`.dsk`).
+
+## New in 0.5.0
+
+- **For both FPGAs**: a release holds one file for a board with the XC7A50T (`cpc.cor`) and one for a board with the XC7A100T (`cpc_100T.cor`), with the same version. F8 System of host 0.4.0 shows the board's FPGA. On the card the name is always `cpc.cor`.
+- **`Reset` and `Restart Core`** are the first two rows of F1. `Reset` resets the machine. `Restart Core` starts the core completely new, as from the host's menu: the core, the ROMs and the settings. The files in the media slots stay in. This needs MultiCore 0.4.0; an older host loads the ROMs again and resets the machine. The rows `Reload ROMs, reset` and `Restart core` in F8 are gone.
+- **A new browser asks at the board**: the screen shows a question with a code, and RETURN allows it. One permission is good for the host and for all cores that have this change.
 
 ## ROMs
 

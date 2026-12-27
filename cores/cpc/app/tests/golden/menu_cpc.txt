@@ -1,8 +1,8 @@
 core CPC_ Amstrad CPC 464 / 664 / 6128
 area F1 Home
   tab 1 Home
-    task Reset (closes the menu)
-    task Reload ROMs, reset (closes the menu)
+    fixed Reset
+    fixed Restart Core
     media A:
     media B:
     media Tape
@@ -26,7 +26,6 @@ area F5 CPC
 area F8 System (shifted)
   tab 1 System
     heading Actions
-    fixed Restart core
     fixed Return to host menu
     fixed Power cycle
     fixed Power off

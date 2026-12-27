@@ -199,7 +199,7 @@ static int mount_drive(CoreCtx *c, const char *path, int drive, char *msg, int m
         return 1;
     }
     if (!(st->have & (1 << R_AMS))) {
-        snprintf(msg, msglen, "amsdos.rom is not in the core's roms folder - the disk drive needs it (reload the ROMs once it is there)");
+        snprintf(msg, msglen, "amsdos.rom is not in the core's roms folder - the disk drive needs it (choose Restart Core once it is there)");
         return 1;
     }
     return cpcd_mount(c, &st->disks, drive, path, msg, msglen);
