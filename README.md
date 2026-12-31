@@ -12,10 +12,11 @@ The three CPC models with floppy images (`.dsk`).
 
 ## New in 0.6.0
 
-- **The LEDs of the case** show what you choose in the host's F8 (MultiCore 0.4.1). For this core the drive lamp lights while the disk drive's motor runs.
-- **Sound on the optical S/PDIF output.**
+- **The LEDs of the case** show what you choose in the host's F8 System (`LED 1` to `LED 3`, MultiCore 0.4.1). `Drive` is on while the disk drive's motor runs.
+- **Optical sound**: the 3.5 mm audio jack is also an optical S/PDIF output (a mini-TOSLINK cable). It carries the sound of the core.
 - **A steadier picture for capture devices**: the sync of the picture is corrected. The pause after a change of the picture and the time of the question follow the host's `Sync pause` and `Confirm time` (MultiCore 0.4.1).
-- **Known ROM dumps are recognised** by their checksum: the menu can name the version of a ROM file, and the host's ROM import finds a known dump under another name. Any other file is taken as before. Only the AMSDOS ROM has a sum so far.
+- **ROM versions**: the menu names a known dump of the AMSDOS ROM, and the host's ROM import (F8 System > `Cores and ROMs`, key **I**) finds such a dump under any file name. No file is refused for its checksum. The OS and BASIC ROMs have no sum.
+- **For scripts on the network**: the core describes status panels (the machine, the media, input) and its own operations to clients of its web interface.
 - Built with SDK 0.11.0.
 
 ## New in 0.5.0
