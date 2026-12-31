@@ -17,6 +17,7 @@ The three CPC models with floppy images (`.dsk`).
 - **A steadier picture for capture devices**: the sync of the picture is corrected. The pause after a change of the picture and the time of the question follow the host's `Sync pause` and `Confirm time` (MultiCore 0.4.1).
 - **ROM versions**: the menu names a known dump of the AMSDOS ROM, and the host's ROM import (F8 System > `Cores and ROMs`, key **I**) finds such a dump under any file name. No file is refused for its checksum. The OS and BASIC ROMs have no sum.
 - **For scripts on the network**: the core describes status panels (the machine, the media, input) and its own operations to clients of its web interface.
+- **Bug report** in the core's F8 writes the report now. Before, it did nothing ([#563](https://github.com/Jondalar/TRX64U-MultiCore/issues/563)).
 - Built with SDK 0.11.0.
 
 ## New in 0.5.0
