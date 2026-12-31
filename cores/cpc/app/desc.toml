@@ -89,6 +89,9 @@ names = ["amsdos.rom"]
 sizes = [16384]
 put_op = "cpc.put_amsdos"
 set = 6
+sha1 = [
+    "39102c8e9cb55fcc0b9b62098780ed4a3cb6a4bb amsdos",
+]
 
 [[core_setting]]
 key = "Model"
