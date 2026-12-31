@@ -26,7 +26,7 @@ cpcapp run cpc_ledcores test_ledcores.cc $CPCD
 cpcapp run cpc_joyswap test_joyswap.cc $CPCD
 # T239.5 D13: every key of its menu against its golden (cpc_keywalk: golden/keywalk_cpc.txt, ids_cpc.txt) and its declaration over the API (cpc_uicover), TEST_APP_CPC
 cpcapp run cpc_keywalk test_keywalk.cc libfiles.cc instfiles.cc instcore.cc $CPCD
-cpcapp run cpc_uicover test_uicover.cc uiapp.cc libfiles.cc $SVC $CPCD
+cpcapp run cpc_uicover test_uicover.cc uiapp.cc appdlg.cc libfiles.cc $SVC $CPCD
 cpcapp run cpc_mounts $CPCM
 cpcapp run cpc_newdisk test_newdisk.cc newdisk.cc newfile.cc $CPCD
 cpcapp run cpc_createflow test_createflow.cc newdisk.cc newfile.cc $CPCD
