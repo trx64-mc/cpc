@@ -255,3 +255,86 @@ pc_keys = true
 
 [mount]
 names = ["A", "B", "Tape"]
+
+# T389 D10: the status panels of the web page and the terminal (api.md 10.2)
+[[panel]]
+title = "MACHINE"
+rows = [
+  { label = "Model", setting = "Model" },
+  { label = "CRTC", setting = "CRTC type" },
+  { label = "Video", setting = "System Mode" },
+  { label = "Picture", state = "video.line" },
+  { label = "Up", state = "machine.uptime" },
+]
+
+[[panel]]
+title = "MEDIA"
+rows = [
+  { label = "Drive A", state = "cpc.a.image" },
+  { label = "Drive B", state = "cpc.b.image" },
+  { label = "Tape", state = "cpc.tape.image" },
+  { label = "Write protect", setting = "Disks write protected" },
+  { label = "SD", state = "media.sd" },
+  { label = "USB0", state = "media.usb0" },
+]
+
+[[panel]]
+title = "INPUT"
+rows = [
+  { label = "Joystick ports", setting = "Joystick ports" },
+]
+
+# T389 D11: the core's own operations in words (api.md 10.3)
+[[command]]
+op = "cpc.mount"
+title = "Mount a disk"
+help = "Puts a .dsk image into drive 0 (A:) or 1 (B:); boot 1 resets the machine after it."
+word = "/disk"
+
+[[command]]
+op = "cpc.eject"
+title = "Eject a disk"
+help = "Takes the disk out of drive 0 (A:) or 1 (B:)."
+word = "/diskeject"
+
+[[command]]
+op = "cpc.tape_insert"
+title = "Insert a tape"
+help = "Puts a tape image into the tape deck; play 1 starts it."
+word = "/tape"
+
+[[command]]
+op = "cpc.tape_play"
+title = "Tape: play"
+help = "Starts the tape."
+word = "/play"
+
+[[command]]
+op = "cpc.tape_stop"
+title = "Tape: stop"
+help = "Stops the tape."
+word = "/stop"
+
+[[command]]
+op = "cpc.tape_rewind"
+title = "Tape: rewind"
+help = "Rewinds the tape to its start."
+word = "/rewind"
+
+[[command]]
+op = "cpc.tape_prev"
+title = "Tape: previous block"
+help = "Goes back one block on the tape."
+word = "/prevblock"
+
+[[command]]
+op = "cpc.tape_next"
+title = "Tape: next block"
+help = "Goes on one block on the tape."
+word = "/nextblock"
+
+[[command]]
+op = "cpc.tape_eject"
+title = "Tape: eject"
+help = "Takes the tape out."
+word = "/tapeeject"
