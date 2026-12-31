@@ -4,11 +4,19 @@ The Amstrad CPC 464, 664 and 6128 for TRX64U MultiCore on the C64 Ultimate and t
 
 | Core | Folder | Version |
 |---|---|---|
-| Amstrad CPC 464 / 664 / 6128 | `cores/cpc/` | 0.5.0 |
+| Amstrad CPC 464 / 664 / 6128 | `cores/cpc/` | 0.6.0 |
 
 Each core is a large core: its own bitstream, its own `.cor`, its own app. State in the registry: experimental.
 
 The three CPC models with floppy images (`.dsk`).
+
+## New in 0.6.0
+
+- **The LEDs of the case** show what you choose in the host's F8 (MultiCore 0.4.1). For this core the drive lamp lights while the disk drive's motor runs.
+- **Sound on the optical S/PDIF output.**
+- **A steadier picture for capture devices**: the sync of the picture is corrected. The pause after a change of the picture and the time of the question follow the host's `Sync pause` and `Confirm time` (MultiCore 0.4.1).
+- **Known ROM dumps are recognised** by their checksum: the menu can name the version of a ROM file, and the host's ROM import finds a known dump under another name. Any other file is taken as before. Only the AMSDOS ROM has a sum so far.
+- Built with SDK 0.11.0.
 
 ## New in 0.5.0
 
